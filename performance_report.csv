@@ -1,0 +1,13 @@
+===== WEBSITE PERFORMANCE ANALYZER =====
+
+Website: https://www.google.com
+Status: 200
+Response Time: 245.32 ms
+Availability: Online
+
+Website: https://www.github.com
+Status: 200
+Response Time: 310.45 ms
+Availability: Online
+
+Report saved to performance_report.csv
